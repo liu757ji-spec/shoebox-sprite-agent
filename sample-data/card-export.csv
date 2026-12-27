@@ -1,0 +1,9 @@
+transaction_date,merchant,type,total
+2026-12-03,USPS,shipping,$42.10
+2026-12-06,Office Depot,supplies,$27.84
+2026-12-09,Shopify,software,$39.00
+2026-12-12,Delta,travel,$612.40
+2026-12-15,USPS,shipping,$31.20
+2026-12-19,Namecheap,domains,$14.98
+2026-12-22,Canva,software,$12.99
+2026-12-23,Broken Row,supplies,
